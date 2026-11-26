@@ -34,6 +34,8 @@
 
 ### 医学融合
 
+- **MICCAI** · CT + 活检全切片病理图像（WSI） · [DRGFuse: Alignment-Guided Dual-Layer Reliability-Gated CT–WSI Fusion for Preoperative TRG0 Vs TRG1–3 Prediction in Esophageal Cancer](https://papers.miccai.org/miccai-2026/0304-Paper1899.html) · [开放获取 PDF](https://papers.miccai.org/miccai-2026/paper/1899_paper.pdf)
+  用跨模态对齐和双层可靠性门控融合治疗前的 CT 与活检全切片图像，在术前预测食管癌新辅助治疗后的肿瘤退缩分级（TRG0 对 TRG1–3）。
 - **MICCAI** · 医学多模态 · [Knowledge-Enhanced Representation Learning with Retrieval-Augmented Multimodal Fusion for Survival Prediction](https://papers.miccai.org/miccai-2026/0538-Paper1405.html)
   考察检索增强和多模态融合如何共同用于生存预测。
 - **MICCAI** · 医院多源临床数据 · [Medical Knowledge-Guided Fusion of Holistic Hospital Data for Tumor Survival Analysis](https://papers.miccai.org/miccai-2026/0636-Paper0988.html)
